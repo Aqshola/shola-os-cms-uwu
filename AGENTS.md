@@ -2,9 +2,16 @@ This is an EmDash site -- a CMS built on Astro with a full admin UI.
 
 ## Commands
 
+Use **Bun** as the default package manager and command runner in this project:
+
 ```bash
-npx emdash dev        # Start dev server (runs migrations, seeds, generates types)
-npx emdash types      # Regenerate TypeScript types from schema
+bun install           # Install dependencies
+bun run dev           # Start dev server (Astro + EmDash)
+bun run typecheck     # Run astro check
+bun run build         # Build production bundle
+bun run deploy        # Build and deploy to Cloudflare Workers
+bunx emdash dev       # Start EmDash dev server (runs migrations, seeds, generates types)
+bunx emdash types     # Regenerate TypeScript types from schema
 ```
 
 The admin UI is at `http://localhost:4321/_emdash/admin`.
